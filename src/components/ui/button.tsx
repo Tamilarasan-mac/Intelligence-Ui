@@ -10,12 +10,12 @@ export interface ButtonProps
 }
 
 const variants = {
-  default: 'bg-white text-midnight hover:bg-blue-highlight hover:text-white transition-colors',
+  default: 'bg-ink text-canvas hover:bg-accent hover:text-white transition-colors',
   ghost:
-    'bg-transparent text-white hover:bg-white/10 hover:text-white transition-colors',
+    'bg-transparent text-ink hover:bg-surface-strong hover:text-ink transition-colors',
   outline:
-    'border border-white/20 text-white hover:bg-white/10 transition-colors',
-  accent: 'bg-blue-highlight text-white hover:bg-blue-highlight/90 transition-colors',
+    'border border-line-strong text-ink hover:bg-surface transition-colors',
+  accent: 'bg-accent text-white hover:brightness-110 transition-colors',
 }
 
 const sizes = {
@@ -35,7 +35,7 @@ export function Button({
   const base = cn(
     'inline-flex items-center justify-center rounded-lg font-medium',
     'transition-all duration-200',
-    'focus:outline-none focus:ring-2 focus:ring-blue-highlight focus:ring-offset-2 focus:ring-offset-midnight',
+    'focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-canvas',
     'disabled:opacity-50 disabled:pointer-events-none',
     variants[variant],
     sizes[size],

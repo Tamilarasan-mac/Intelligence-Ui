@@ -30,22 +30,22 @@ export function Hero() {
         transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1] }}
         className="relative z-10 max-w-2xl"
       >
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 mb-6">
-          <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" aria-hidden="true" />
-          <span className="text-xs font-mono text-blue-300">LIVE • CONSOLE READY</span>
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-line bg-surface mb-6">
+          <span className="w-2 h-2 rounded-full bg-success animate-pulse" aria-hidden="true" />
+          <span className="text-xs font-mono text-accent-ink">LIVE • CONSOLE READY</span>
         </div>
 
         <h1
           id="hero-heading"
-          className="font-display text-5xl md:text-7xl font-bold tracking-tight text-white mb-4 leading-tight"
+          className="font-display text-5xl md:text-7xl font-bold tracking-tight text-ink mb-4 leading-tight"
         >
           <span className="block">HELLO, I'M TAMILARASAN</span>
-          <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-blue-300 to-blue-500">
+          <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-500 via-sky-400 to-indigo-500">
             JAVA BACKEND DEVELOPER
           </span>
         </h1>
 
-        <p className="text-lg md:text-xl text-white/70 max-w-lg mx-auto mb-10 font-light leading-relaxed">
+        <p className="text-lg md:text-xl text-ink-soft max-w-lg mx-auto mb-10 font-light leading-relaxed">
           Building secure backend systems, scalable APIs, and intelligent AI-powered applications.
         </p>
 
@@ -54,6 +54,7 @@ export function Hero() {
             size="lg"
             href="#projects"
             onClick={() => audio.click()}
+            onMouseEnter={() => audio.hover()}
           >
             <Play size={18} className="mr-2" />
             Explore Projects
@@ -63,6 +64,7 @@ export function Hero() {
             size="lg"
             href="#resume"
             onClick={() => audio.click()}
+            onMouseEnter={() => audio.hover()}
           >
             <FileText size={18} className="mr-2" />
             View Resume
@@ -72,6 +74,7 @@ export function Hero() {
             size="lg"
             href="#contact"
             onClick={() => audio.click()}
+            onMouseEnter={() => audio.hover()}
           >
             <Send size={18} className="mr-2" />
             Contact Me
@@ -80,7 +83,7 @@ export function Hero() {
       </motion.div>
 
       <div
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-white/50"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-ink-faint"
         aria-hidden="true"
       >
         <span className="text-xs font-mono">SCROLL TO EXPLORE</span>

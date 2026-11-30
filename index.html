@@ -1,10 +1,36 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="midnight">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>intelligence-ui</title>
+    <meta name="theme-color" content="#080D1B" />
+    <meta
+      name="description"
+      content="Tamilarasan R. — Java Backend Developer building secure backend systems, scalable APIs, microservices, and AI-powered applications."
+    />
+    <title>Tamilarasan R. — Java Backend Developer</title>
+    <script>
+      // Apply the persisted theme before first paint to avoid a flash.
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme')
+          if (stored === 'dark') stored = 'midnight'
+          if (stored === 'light') stored = 'pearl'
+          if (stored !== 'midnight' && stored !== 'graphite' && stored !== 'pearl') {
+            stored =
+              window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'pearl'
+                : 'midnight'
+          }
+          var root = document.documentElement
+          root.setAttribute('data-theme', stored)
+          root.style.colorScheme = stored === 'pearl' ? 'light' : 'dark'
+        } catch (error) {
+          document.documentElement.setAttribute('data-theme', 'midnight')
+        }
+      })()
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -96,6 +96,14 @@ export const PERSONAL = {
   tagline: 'BUILDING INTELLIGENT SYSTEMS. ENGINEERING BETTER SOLUTIONS.',
   summary:
     'I am a Java Backend Developer with a Bachelor of Computer Applications (BCA), focused on building secure backend applications, scalable REST APIs, microservices, and AI-powered applications.',
+  introduction:
+    "I'm a Java Backend Developer passionate about building secure, scalable, and intelligent applications. My interests include backend architecture, microservices, database engineering, and AI-powered solutions. I enjoy solving technical problems and continuously improving my engineering skills.",
+  technicalInterests: [
+    'Backend architecture',
+    'Microservices',
+    'Database engineering',
+    'AI-powered solutions',
+  ],
   education: [
     {
       degree: 'Bachelor of Computer Applications (BCA)',
