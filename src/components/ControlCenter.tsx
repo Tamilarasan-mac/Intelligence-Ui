@@ -1,4 +1,5 @@
-import { useEffect, useRef, type KeyboardEvent } from 'react'
+import type React from 'react'
+import { useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Palette, X, Check, Monitor, Sparkles } from 'lucide-react'
 import { audio } from '@/lib/audio'
@@ -19,7 +20,7 @@ export function ControlCenter({ open, onClose }: ControlCenterProps) {
   useEffect(() => {
     if (!open) return
 
-    const onKeyDown = (event: KeyboardEvent) => {
+    const onKeyDown = (event: globalThis.KeyboardEvent) => {
       if (event.key === 'Escape') {
         audio.close()
         onClose()
@@ -67,7 +68,7 @@ export function ControlCenter({ open, onClose }: ControlCenterProps) {
     audio.theme()
   }
 
-  const onOptionKeyDown = (event: KeyboardEvent<HTMLButtonElement>, index: number) => {
+  const onOptionKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>, index: number) => {
     if (!['ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft', 'Home', 'End'].includes(event.key)) {
       return
     }
